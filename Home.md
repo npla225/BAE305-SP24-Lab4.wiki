@@ -24,25 +24,47 @@ Misc. Wires
 
 **Part 1-Limits of Op Amps**
 
-Unity gain inverting op amp
+**Unity gain inverting op amp**
 1. Begin with setting up the DC power supplies with one to have positive output voltage ( red lead to power and black lead to ground) and one to have negative output voltage (black lead to power and red lead to ground).
 2. Assemble the voltage divider in series with the 68 kΩ resistor and the inverting input(pin 2) of the op amp.
 3. Place another 68 kΩ resistor in parallel with the op amp leading from the inverting input(pin 2) to output(pin 6).
 4. Connect the positive output voltage and negative output voltage leads to the op amp (positive output to pin 7 and negative output to pin 4).
 5. Ground the non-inverting input(pin 3).
 
+**Image of unity gain op amp**
+![IMG_7683](https://github.com/npla225/BAE305-SP24-Lab4/assets/156371043/aa3af08f-a0e8-413d-b179-6ec9b8a25e56)
+
+
 **moderate gain inverting op amp**
+1. 
+
+**Image of moderate gain inverting op amp**
+![IMG_7686](https://github.com/npla225/BAE305-SP24-Lab4/assets/156371043/04a92c10-e38e-49d3-a1fb-2d98bd52f99a)
 
 **high gain inverting op amp**
+1. 
+
+**Image of high gain inverting op amp**
+![IMG_7687](https://github.com/npla225/BAE305-SP24-Lab4/assets/156371043/94d4447e-b36c-4392-b7df-f5ed3d583f2f)
 
 **Part 2-Op Amps and Frequency Response**
 
 **voltage follower**
+1.
+**Image of voltage follower circuit**
+![IMG_7690](https://github.com/npla225/BAE305-SP24-Lab4/assets/156371043/f1529992-f799-414b-9646-78a884b076c9)
 
 **integrating op amp**
+1. 
+
+**Image of integrating op amp**
+![IMG_7695](https://github.com/npla225/BAE305-SP24-Lab4/assets/156371043/f3afb30d-c3d4-47e1-b7b3-3b63decbd496)
 
 **differentiating op amp**
+1. 
 
+**Image of differentiating op amp circuit**
+![IMG_7699](https://github.com/npla225/BAE305-SP24-Lab4/assets/156371043/821a422b-2c5e-4e98-b218-2e2a934fc4c1)
 
 # Test Equipment
 
