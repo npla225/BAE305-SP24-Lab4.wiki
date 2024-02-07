@@ -36,13 +36,19 @@ Misc. Wires
 
 
 **moderate gain inverting op amp**
-1. 
+1. Beginning with the unity gain op amp circuit disconnect the voltage divider 
+2. Replace the 68 kΩ resistor in series with a 330 kΩ resistor and connect the function generator in series before the resistor
+3. Replace the 68 kΩ in parallel with the op amp with a 330 kΩ resistor
+4. Connect the channel one lead of the oscilloscope in parallel with the first resistor
+5. Connect the channel two lead of the oscilloscope in parallel with the op amp output
 
 **Image of moderate gain inverting op amp**
 ![IMG_7686](https://github.com/npla225/BAE305-SP24-Lab4/assets/156371043/04a92c10-e38e-49d3-a1fb-2d98bd52f99a)
 
 **high gain inverting op amp**
-1. 
+1. Begin with the moderate gain op amp circuit
+2. Replace the first resistor in series with a 1 kΩ resistor
+3. Replace the second resistor in parallel with the op amp with a 1.5 MΩ resistor
 
 **Image of high gain inverting op amp**
 ![IMG_7687](https://github.com/npla225/BAE305-SP24-Lab4/assets/156371043/94d4447e-b36c-4392-b7df-f5ed3d583f2f)
@@ -50,18 +56,25 @@ Misc. Wires
 **Part 2-Op Amps and Frequency Response**
 
 **voltage follower**
-1.
+1. Begin with the high gain inverting op amp circuit
+2. Replace the first 1 kΩ resistor in series with a 68 kΩ resistor
+3. Remove the 1.5 MΩ resistor in parallel and replace with a wire
+
 **Image of voltage follower circuit**
 ![IMG_7690](https://github.com/npla225/BAE305-SP24-Lab4/assets/156371043/f1529992-f799-414b-9646-78a884b076c9)
 
 **integrating op amp**
-1. 
+1. Begin with the voltage follower circuit
+2. Replace the first 68 kΩ resistor in series with a 22 kΩ resistor
+3. Remove the wire in parallel with the op amp and replace with a 1 nF capacitor and a 220 kΩ resistor in parallel
 
 **Image of integrating op amp**
 ![IMG_7695](https://github.com/npla225/BAE305-SP24-Lab4/assets/156371043/f3afb30d-c3d4-47e1-b7b3-3b63decbd496)
 
 **differentiating op amp**
-1. 
+1. Begin with the integrating op amp circuit
+2. Replace the first 22 kΩ resistor in series with a 100 nF capacitor
+3. Remove the capacitor and resistor parallel loop and replace with a 4.7 kΩ resistor
 
 **Image of differentiating op amp circuit**
 ![IMG_7699](https://github.com/npla225/BAE305-SP24-Lab4/assets/156371043/821a422b-2c5e-4e98-b218-2e2a934fc4c1)
