@@ -31,7 +31,7 @@ Misc. Wires
 4. Connect the positive output voltage and negative output voltage leads to the op amp (positive output to pin 7 and negative output to pin 4).
 5. Ground the non-inverting input(pin 3).
 
-**Image of unity gain op amp**
+** Image of unity gain op amp
 ![IMG_7683](https://github.com/npla225/BAE305-SP24-Lab4/assets/156371043/aa3af08f-a0e8-413d-b179-6ec9b8a25e56)
 
 
@@ -42,7 +42,7 @@ Misc. Wires
 4. Connect the channel one lead of the oscilloscope in parallel with the first resistor
 5. Connect the channel two lead of the oscilloscope in parallel with the op amp output
 
-**Image of moderate gain inverting op amp**
+** Image of moderate gain inverting op amp
 ![IMG_7686](https://github.com/npla225/BAE305-SP24-Lab4/assets/156371043/04a92c10-e38e-49d3-a1fb-2d98bd52f99a)
 
 **high gain inverting op amp**
@@ -50,7 +50,7 @@ Misc. Wires
 2. Replace the first resistor in series with a 1 kΩ resistor
 3. Replace the second resistor in parallel with the op amp with a 1.5 MΩ resistor
 
-**Image of high gain inverting op amp**
+** Image of high gain inverting op amp
 ![IMG_7687](https://github.com/npla225/BAE305-SP24-Lab4/assets/156371043/94d4447e-b36c-4392-b7df-f5ed3d583f2f)
 
 **Part 2-Op Amps and Frequency Response**
@@ -60,7 +60,7 @@ Misc. Wires
 2. Replace the first 1 kΩ resistor in series with a 68 kΩ resistor
 3. Remove the 1.5 MΩ resistor in parallel and replace with a wire
 
-**Image of voltage follower circuit**
+** Image of voltage follower circuit
 ![IMG_7690](https://github.com/npla225/BAE305-SP24-Lab4/assets/156371043/f1529992-f799-414b-9646-78a884b076c9)
 
 **integrating op amp**
@@ -68,7 +68,7 @@ Misc. Wires
 2. Replace the first 68 kΩ resistor in series with a 22 kΩ resistor
 3. Remove the wire in parallel with the op amp and replace with a 1 nF capacitor and a 220 kΩ resistor in parallel
 
-**Image of integrating op amp**
+** Image of integrating op amp
 ![IMG_7695](https://github.com/npla225/BAE305-SP24-Lab4/assets/156371043/f3afb30d-c3d4-47e1-b7b3-3b63decbd496)
 
 **differentiating op amp**
@@ -76,7 +76,7 @@ Misc. Wires
 2. Replace the first 22 kΩ resistor in series with a 100 nF capacitor
 3. Remove the capacitor and resistor parallel loop and replace with a 4.7 kΩ resistor
 
-**Image of differentiating op amp circuit**
+** Image of differentiating op amp circuit
 ![IMG_7699](https://github.com/npla225/BAE305-SP24-Lab4/assets/156371043/821a422b-2c5e-4e98-b218-2e2a934fc4c1)
 
 # Test Equipment
@@ -93,7 +93,7 @@ Misc. Wires
 
 **Part 1-Limits of Op Amps**
 
-Unity gain inverting op amp
+**Unity gain inverting op amp**
 1. Measure and record actual values for both 68 kΩ resistors.
 2. Connect one Digital multimeter(DMM) in parallel with the 68 kΩ resistor connected to the voltage divider and the non-inverting input of the op amp
 (pin 3).
@@ -117,14 +117,17 @@ Unity gain inverting op amp
 
 **Part 1-Limits of Op Amps**
 
-Unity gain inverting op amp
+**Unity gain inverting op amp**
+
+** graph comparing the measured Vin and Vout and the calculated Vout using actual resistor values
+![image](https://github.com/npla225/BAE305-SP24-Lab4/assets/156371043/a10f88ab-76b9-4c57-98fa-1dde7410cd4d)
 
 **moderate gain inverting op amp**
 
-**image of output signals at low voltage**
+** image of output signals at low voltage
 ![IMG_7684](https://github.com/npla225/BAE305-SP24-Lab4/assets/156371043/426de16d-a138-40f5-b69c-827697041089)
 
-**image of output signals at high voltage**
+** image of output signals at high voltage
 ![IMG_7685](https://github.com/npla225/BAE305-SP24-Lab4/assets/156371043/4f44df28-8fd3-4146-8498-7c4c1c4272a8)
 
 **high gain inverting op amp**
@@ -136,19 +139,22 @@ Unity gain inverting op amp
 **Part 2-Op Amps and Frequency Response**
 
 **voltage follower**
-**image of output signals from voltage follower at lower frequency**
+
+** image of output signals from voltage follower at lower frequency
 ![IMG_7692](https://github.com/npla225/BAE305-SP24-Lab4/assets/156371043/4fab7e67-4f92-4b99-a408-cabff2944b8b)
 
-**image of output signals from voltage follower at higher frequency**
+** image of output signals from voltage follower at higher frequency
 ![IMG_7693](https://github.com/npla225/BAE305-SP24-Lab4/assets/156371043/8dc1aae2-36f1-461f-8b96-c9090547ef0d)
 
 
 **integrating op amp**
-**image of output signals from integrating op amp**
+
+** image of output signals from integrating op amp
 ![IMG_7697](https://github.com/npla225/BAE305-SP24-Lab4/assets/156371043/7d400ef5-5524-4817-9232-53a49e57e874)
 
 **differentiating op amp**
-**image of output signals from differentiating op amp**
+
+** image of output signals from differentiating op amp
 ![IMG_7702](https://github.com/npla225/BAE305-SP24-Lab4/assets/156371043/82b1d419-a5c0-4394-bebc-e7ac7c3becad)
 
 # Discussion
