@@ -194,7 +194,7 @@ The frequency limit for the 741 op amp is 40 KHZ, after this point the signals f
 ![IMG_7702](https://github.com/npla225/BAE305-SP24-Lab4/assets/156371043/82b1d419-a5c0-4394-bebc-e7ac7c3becad)
 
 # Discussion
-1.Compare the performance of each amplifier circuit to its expected theoretical performance with regard to gain.
+1. Compare the performance of each amplifier circuit to its expected theoretical performance with regard to gain.
 
 For the moderate gain circuit the the voltage calculated gain resulted in a value of 41.13, when this was compared to labeled resistor value gain calculation there was a difference of 0.89. To verify if this was accurate, the resistor gain was recalculated using the measured resistance values and a difference of 0.73 was recorded, verifying the op amp gain measured was similar to the predicted gain.
 
