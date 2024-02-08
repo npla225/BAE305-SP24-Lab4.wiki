@@ -168,13 +168,16 @@ Misc. Wires
 ![IMG_7702](https://github.com/npla225/BAE305-SP24-Lab4/assets/156371043/82b1d419-a5c0-4394-bebc-e7ac7c3becad)
 
 # Discussion
-1.Compare the performance of each amplifier circuit to its expected theoretical performance with
-regard to gain.
+1.Compare the performance of each amplifier circuit to its expected theoretical performance with regard to gain.
+
 
 2. Comment on the limits of op amp circuits with respect to maximum output voltage.
 
+When measuring output voltage on the oscilloscope, the peak voltage would plateau due to the output voltage exceeding the limits that the oscilloscope could display. This made it difficult to calculate the gain at higher input voltages since the voltage output reading was not properly displayed.
+
 3. Are the LM741 op amps symmetric i.e. does the positive voltage performance equal the
 negative voltage performance?
+
 
 4. Did the integrating and differentiating circuits perform the mathematical operations expected?
 
