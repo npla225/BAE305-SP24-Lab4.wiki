@@ -102,8 +102,18 @@ Misc. Wires
 5. Adjust the voltage divider to record 9 different input and output voltages.
 
 **moderate gain inverting op amp**
+1. Using the DMM record the actual values of the resistors
+2. Turn on the function generator and document the results displayed on the oscilloscope
+3. Calculate the gain using the labeled resistor values for the circuit (R2/R1)
+4. Verify the accuracy of the resistor-calculated gain by dividing the output voltage by the input voltage and comparing the results
+5. If the labeled resistor value for gain differs from the displayed voltage gain, use measured resistor values and compare again to the voltage calculated gain
 
 **high gain inverting op amp**
+1. Using the DMM record the actual values of the resistors
+2. Turn on the function generator
+3. Calculate the gain using the labeled resistor values for the circuit (R2/R1)
+4. Verify the accuracy of the resistor-calculated gain by dividing the output voltage by the input voltage and comparing the results
+5. If the labeled resistor value for gain differs from the displayed voltage gain, use measured resistor values and compare again to the voltage calculated gain
 
 **Part 2-Op Amps and Frequency Response**
 
