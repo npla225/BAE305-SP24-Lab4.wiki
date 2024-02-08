@@ -134,6 +134,12 @@ Misc. Wires
 
 **moderate gain inverting op amp**
 
+| Gain Method  | Gain Value |
+| ------------ | -----------|
+|Voltage | 41.13 |
+|Resistor Label | 40.24 |
+|Resistor Measured|  41.86 |
+
 ** image of output signals at low voltage
 ![IMG_7684](https://github.com/npla225/BAE305-SP24-Lab4/assets/156371043/426de16d-a138-40f5-b69c-827697041089)
 
@@ -142,13 +148,23 @@ Misc. Wires
 
 **high gain inverting op amp**
 
+| Gain Method  | Gain Value |
+| ------------ | -----------|
+|Voltage | 25 |
+|Resistor Label | 22.05 |
+|Resistor Measured| 22.03 |
+
+** image of high gain signals at high input voltage
 ![IMG_7688](https://github.com/npla225/BAE305-SP24-Lab4/assets/156371043/097cba14-01a4-485f-8ba4-d4ee27c5c564)
 
+** image of high gain signals at low input voltage
 ![IMG_7689](https://github.com/npla225/BAE305-SP24-Lab4/assets/156371043/d936cebe-1ee0-40b3-ba52-bdd78d2ae451)
 
 **Part 2-Op Amps and Frequency Response**
 
 **voltage follower**
+
+The frequency limit for the 741 op amp is 40 KHZ, after this point the signals fall out of uniformity with each other and can be distinguished as separate voltage input and output signals.
 
 ** image of output signals from voltage follower at lower frequency
 ![IMG_7692](https://github.com/npla225/BAE305-SP24-Lab4/assets/156371043/4fab7e67-4f92-4b99-a408-cabff2944b8b)
