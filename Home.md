@@ -178,9 +178,10 @@ When measuring output voltage on the oscilloscope, the peak voltage would platea
 3. Are the LM741 op amps symmetric i.e. does the positive voltage performance equal the
 negative voltage performance?
 
+Yes, if you look at the graph for the unity gain inverting circuit, the slope is linear for the measured output and input voltages and it maintains this trend after the inflection point for the voltages. The equation for the trendline with a fit coefficient of 1 was also that of a linear plot, confirming this conclusion. 
 
 4. Did the integrating and differentiating circuits perform the mathematical operations expected?
 
-Yes, after the circuits were connected to the oscilloscope it was easy to see the operations being performed. On the function generator there are three options for the output wave shape: sinusoidal, triangular, and square. For the integrating op amp if you were to set the input signal, channel 1, to a triangular wave, the output wave would be sinusoidal. Similarly with the differentiating op amp, if you were to have the frequency generator set to triangular, channel 1 would display a triangular wave pattern but channel 2 would display a square wave, showing the input has been differentiated.  
+Yes and no. after the circuits were connected to the oscilloscope it was easy to see the operations being performed. On the function generator there are three options for the output wave shape: sinusoidal, triangular, and square. For the integrating op amp if you were to set the input signal, channel 1, to a triangular wave, the output wave would be sinusoidal. Similarly with the differentiating op amp, if you were to have the frequency generator set to triangular, channel 1 would display a triangular wave pattern but channel 2 would display a square wave, showing the input has been differentiated. But since the op amp is not fast enough to switch immediately with the currents the triangular and square waves are off making them not ideal calculators. This result was also seen across the square wave and the infinite slope outputs, the op amp simply cant keep up.
 
 # Conclusion
