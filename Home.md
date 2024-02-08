@@ -121,17 +121,47 @@ Unity gain inverting op amp
 
 **moderate gain inverting op amp**
 
+**image of output signals at low voltage**
+![IMG_7684](https://github.com/npla225/BAE305-SP24-Lab4/assets/156371043/426de16d-a138-40f5-b69c-827697041089)
+
+**image of output signals at high voltage**
+![IMG_7685](https://github.com/npla225/BAE305-SP24-Lab4/assets/156371043/4f44df28-8fd3-4146-8498-7c4c1c4272a8)
+
 **high gain inverting op amp**
+
+![IMG_7688](https://github.com/npla225/BAE305-SP24-Lab4/assets/156371043/097cba14-01a4-485f-8ba4-d4ee27c5c564)
+
+![IMG_7689](https://github.com/npla225/BAE305-SP24-Lab4/assets/156371043/d936cebe-1ee0-40b3-ba52-bdd78d2ae451)
 
 **Part 2-Op Amps and Frequency Response**
 
 **voltage follower**
+**image of output signals from voltage follower at lower frequency**
+![IMG_7692](https://github.com/npla225/BAE305-SP24-Lab4/assets/156371043/4fab7e67-4f92-4b99-a408-cabff2944b8b)
+
+**image of output signals from voltage follower at higher frequency**
+![IMG_7693](https://github.com/npla225/BAE305-SP24-Lab4/assets/156371043/8dc1aae2-36f1-461f-8b96-c9090547ef0d)
+
 
 **integrating op amp**
+**image of output signals from integrating op amp**
+![IMG_7697](https://github.com/npla225/BAE305-SP24-Lab4/assets/156371043/7d400ef5-5524-4817-9232-53a49e57e874)
 
 **differentiating op amp**
+**image of output signals from differentiating op amp**
+![IMG_7702](https://github.com/npla225/BAE305-SP24-Lab4/assets/156371043/82b1d419-a5c0-4394-bebc-e7ac7c3becad)
 
 # Discussion
-Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
+1.Compare the performance of each amplifier circuit to its expected theoretical performance with
+regard to gain.
+
+2. Comment on the limits of op amp circuits with respect to maximum output voltage.
+
+3. Are the LM741 op amps symmetric i.e. does the positive voltage performance equal the
+negative voltage performance?
+
+4. Did the integrating and differentiating circuits perform the mathematical operations expected?
+
+Yes, after the circuits were connected to the oscilloscope it was easy to see the operations being performed. On the function generator there are three options for the output wave shape: sinusoidal, triangular, and square. For the integrating op amp if you were to set the input signal, channel 1, to a triangular wave, the output wave would be sinusoidal. Similarly with the differentiating op amp, if you were to have the frequency generator set to triangular, channel 1 would display a triangular wave pattern but channel 2 would display a square wave, showing the input has been differentiated.  
 
 # Conclusion
